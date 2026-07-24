@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Convert 24-hour time to 12-hour format easily.">
+    <title>Time Converter - 24h to 12h</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">🕒 TimeCalc Pro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Add Time</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="convert.html">24h to 12h Converter</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="glass-card">
+            <h1 class="mb-4 text-center fs-3 fw-bold">24h to 12h Converter</h1>
+            <form id="convertForm">
+                <div class="mb-4">
+                    <label class="form-label">Time (24-hour format)</label>
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <input type="number" id="convHour" class="form-control" placeholder="HH (0-23)" min="0" max="23" required>
+                        </div>
+                        <div class="col-6">
+                            <input type="number" id="convMinute" class="form-control" placeholder="MM (0-59)" min="0" max="59" required>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">Convert Time</button>
+            </form>
+
+            <div class="result-box d-none" id="convResultContainer">
+                <p class="form-label mb-1">12-Hour Format</p>
+                <h2 class="result-text" id="convResultTime">--:-- --</h2>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
